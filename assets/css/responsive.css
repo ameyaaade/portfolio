@@ -1,0 +1,23 @@
+@media(max-width:768px){
+  nav{padding:0.85rem 1.1rem;}
+  .nav-links{gap:1rem;}
+  .nav-links a{font-size:0.72rem;}
+  .blob-1{width:190px;height:190px;right:-30px;}
+  .blob-2{width:150px;height:150px;left:-25px;}
+  .blob-3{display:none;}
+  .section-wrap,.section-wrap-sm{padding:3.5rem 1.1rem;}
+  .about-grid{grid-template-columns:1fr;gap:2rem;}
+  .canvas-card{height:200px;}
+  .skills-grid{grid-template-columns:1fr 1fr;}
+  .skills-canvas-card{height:140px;}
+  .edu-grid{grid-template-columns:1fr;}
+  .awards-grid{grid-template-columns:1fr;}
+  .contact-canvas-card{height:130px;}
+  .hero-btns{flex-direction:column;align-items:center;}
+  .btn{width:100%;max-width:260px;justify-content:center;}
+}
+@media(max-width:420px){
+  .skills-grid{grid-template-columns:1fr;}
+  .stats-row{grid-template-columns:1fr 1fr;}
+  .nav-links{gap:0.7rem;}
+}

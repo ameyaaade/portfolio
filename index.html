@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+  <title>Ameya Ade — Full-Stack Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="assets/css/reset.css"/>
+  <link rel="stylesheet" href="assets/css/variables.css"/>
+  <link rel="stylesheet" href="assets/css/main.css"/>
+  <link rel="stylesheet" href="assets/css/sections/navbar.css"/>
+  <link rel="stylesheet" href="assets/css/sections/hero.css"/>
+  <link rel="stylesheet" href="assets/css/sections/about.css"/>
+  <link rel="stylesheet" href="assets/css/sections/skills.css"/>
+  <link rel="stylesheet" href="assets/css/sections/experience.css"/>
+  <link rel="stylesheet" href="assets/css/sections/education.css"/>
+  <link rel="stylesheet" href="assets/css/sections/contact.css"/>
+  <link rel="stylesheet" href="assets/css/sections/footer.css"/>
+  <link rel="stylesheet" href="assets/css/responsive.css"/>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Ameya <span>Ade</span> ✦</div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Work</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section id="hero">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-content">
+    <div class="hero-badge">✦ Full-Stack Developer · India</div>
+    <h1 class="hero-name">Ameya<br/><span class="outline">Ade</span></h1>
+    <p class="hero-role">Building delightful, scalable web experiences</p>
+    <p class="hero-desc">4+ years crafting enterprise apps with React.js, Java &amp; Spring Boot. From pixel-perfect UIs to robust microservices — I do both.</p>
+    <div class="hero-btns">
+      <a href="#experience" class="btn btn-primary">✦ See My Work</a>
+      <a href="#contact" class="btn btn-ghost">Say Hello 👋</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-wrap">
+    <div class="about-grid">
+      <div class="canvas-card reveal"><canvas id="about-canvas"></canvas></div>
+      <div class="about-text reveal" style="transition-delay:0.15s">
+        <div class="pill-label">🌿 About Me</div>
+        <h2 class="section-title">Hey, I'm Ameya!</h2>
+        <p>A Full-Stack Developer who loves building things that are both beautiful and bulletproof. Equally comfortable wiring up a Spring Boot microservice and polishing a React component.</p>
+        <p>Master of Applied Computing from the University of Windsor. Shipped features at Deloitte for Toyota and Marriott, and started my journey at Nineleaps building scalable web apps.</p>
+        <div class="stats-row">
+          <div class="stat-pill"><div class="stat-num">4+</div><div class="stat-lbl">Years Exp.</div></div>
+          <div class="stat-pill"><div class="stat-num">10+</div><div class="stat-lbl">Tech Skills</div></div>
+          <div class="stat-pill"><div class="stat-num">3</div><div class="stat-lbl">Companies</div></div>
+          <div class="stat-pill"><div class="stat-num">2</div><div class="stat-lbl">Degrees</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-wrap">
+    <div style="text-align:center;margin-bottom:2rem;" class="reveal">
+      <div class="pill-label">🛠 Technical Skills</div>
+      <h2 class="section-title">The Stack I Love</h2>
+    </div>
+    <div class="skills-canvas-card reveal"><canvas id="skills-canvas"></canvas></div>
+    <div class="skills-grid">
+      <div class="skill-card reveal" style="transition-delay:0.05s">
+        <div class="sk-icon">🎨</div><div class="sk-title">Frontend</div>
+        <div class="tags">
+          <span class="tag">React.js</span><span class="tag">Next.js</span><span class="tag">Angular</span>
+          <span class="tag">Vue.js</span><span class="tag">HTML5</span><span class="tag">CSS3/SCSS</span>
+          <span class="tag">Bootstrap</span><span class="tag">Redux</span>
+        </div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.1s">
+        <div class="sk-icon">⚙️</div><div class="sk-title">Backend</div>
+        <div class="tags">
+          <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Node.js</span>
+          <span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">JWT</span>
+        </div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.15s">
+        <div class="sk-icon">🗄️</div><div class="sk-title">Databases</div>
+        <div class="tags"><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span></div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.2s">
+        <div class="sk-icon">🚢</div><div class="sk-title">DevOps & Tools</div>
+        <div class="tags">
+          <span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Jenkins</span>
+          <span class="tag">Git</span><span class="tag">Maven</span><span class="tag">Gradle</span>
+        </div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.25s">
+        <div class="sk-icon">🧪</div><div class="sk-title">Testing & API</div>
+        <div class="tags"><span class="tag">Jest</span><span class="tag">JUnit</span><span class="tag">Postman</span><span class="tag">Swagger</span></div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.3s">
+        <div class="sk-icon">🤝</div><div class="sk-title">Collaboration</div>
+        <div class="tags"><span class="tag">Agile/Scrum</span><span class="tag">Mentoring</span><span class="tag">Code Review</span><span class="tag">JIRA</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="section-wrap-sm">
+    <div class="reveal" style="margin-bottom:2.8rem;">
+      <div class="pill-label">💼 Work History</div>
+      <h2 class="section-title">Experience</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-period">Oct 2025 – Jan 2026</div>
+        <div class="tl-role">Logistics & Systems Support</div>
+        <div class="tl-company">Topline Farms · Ontario, Canada</div>
+        <div class="tl-tags"><span class="tl-tag">SAP TMS</span></div>
+        <ul class="tl-bullets">
+          <li>Technical and operational support for warehouse and logistics systems (SAP TMS).</li>
+          <li>Troubleshot process issues, improving inventory accuracy and workflow efficiency.</li>
+          <li>Collaborated with cross-functional teams to ensure data integrity and compliance.</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal" style="transition-delay:0.1s">
+        <div class="tl-period">Jun 2022 – Dec 2022</div>
+        <div class="tl-role">Consultant</div>
+        <div class="tl-company">Deloitte · Pune, India</div>
+        <div class="tl-tags">
+          <span class="tl-tag">React.js</span><span class="tl-tag">Vue.js</span>
+          <span class="tl-tag">Spring Boot</span><span class="tl-tag">Microservices</span><span class="tl-tag">MongoDB</span>
+        </div>
+        <ul class="tl-bullets">
+          <li>Developed responsive frontend components with React.js, HTML5, and CSS3.</li>
+          <li>Designed and implemented RESTful APIs and Spring Boot microservices.</li>
+          <li>Led code reviews and unit testing with Jest/JUnit.</li>
+          <li>🏆 Spot Award — excellence in quality work and leadership (Marriott Vacations Worldwide).</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal" style="transition-delay:0.2s">
+        <div class="tl-period">Jan 2021 – May 2022</div>
+        <div class="tl-role">Analyst</div>
+        <div class="tl-company">Deloitte · Bangalore, Karnataka</div>
+        <div class="tl-tags">
+          <span class="tl-tag">React.js</span><span class="tl-tag">Angular</span>
+          <span class="tl-tag">Next.js</span><span class="tl-tag">Node.js</span><span class="tl-tag">SQL</span>
+        </div>
+        <ul class="tl-bullets">
+          <li>Built dynamic, responsive UI components with React.js and Next.js.</li>
+          <li>Developed and integrated REST APIs for frontend-backend communication.</li>
+          <li>Improved maintainability with modular SCSS architecture.</li>
+          <li>✨ Shout Out Award — outstanding performance (Toyota Material Handling).</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal" style="transition-delay:0.3s">
+        <div class="tl-period">Jul 2018 – Feb 2020</div>
+        <div class="tl-role">Member of Technical Staff – II</div>
+        <div class="tl-company">Nineleaps · Bangalore, Karnataka</div>
+        <div class="tl-tags">
+          <span class="tl-tag">React.js</span><span class="tl-tag">Angular</span>
+          <span class="tl-tag">Node.js</span><span class="tl-tag">MongoDB</span><span class="tl-tag">Redux</span>
+        </div>
+        <ul class="tl-bullets">
+          <li>Developed scalable web apps with React.js and modern JavaScript (ES6+).</li>
+          <li>Designed REST APIs with Node.js and MongoDB in a microservices architecture.</li>
+          <li>Managed application state with Redux and integrated async APIs via Axios.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="section-wrap">
+    <div style="text-align:center;margin-bottom:2rem;" class="reveal">
+      <div class="pill-label">🎓 Academia</div>
+      <h2 class="section-title">Education</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <div class="edu-emoji">🏛️</div>
+        <div class="edu-degree">Master of Applied Computing</div>
+        <div class="edu-school">University of Windsor, Windsor, ON</div>
+        <div class="edu-period">Jan 2023 – Jul 2025</div>
+      </div>
+      <div class="edu-card reveal" style="transition-delay:0.15s">
+        <div class="edu-emoji">💻</div>
+        <div class="edu-degree">B.E. Computer Science</div>
+        <div class="edu-school">PES Modern College of Engineering, Pune</div>
+        <div class="edu-period">Jun 2015 – Feb 2019</div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-bottom:2rem;" class="reveal">
+      <div class="pill-label">🏆 Recognition</div>
+      <h2 class="section-title">Awards</h2>
+    </div>
+    <div class="awards-grid">
+      <div class="award-card reveal">
+        <div class="award-emoji">🥇</div>
+        <div class="award-title">1st Rank — Project Pitch Competition</div>
+        <div class="award-detail">Business Climate Neutral · University of Windsor</div>
+        <div class="award-year">Dec 2023</div>
+      </div>
+      <div class="award-card reveal" style="transition-delay:0.1s">
+        <div class="award-emoji">⚙️</div>
+        <div class="award-title">Technical Lead — Engineering 4.0 Club</div>
+        <div class="award-detail">Promoted from web developer · University of Windsor</div>
+        <div class="award-year">Sep 2023</div>
+      </div>
+      <div class="award-card reveal" style="transition-delay:0.15s">
+        <div class="award-emoji">🏆</div>
+        <div class="award-title">Spot Award</div>
+        <div class="award-detail">Excellence in quality & leadership · Marriott Vacations Worldwide</div>
+        <div class="award-year">Nov 2022</div>
+      </div>
+      <div class="award-card reveal" style="transition-delay:0.2s">
+        <div class="award-emoji">✨</div>
+        <div class="award-title">Shout Out Award</div>
+        <div class="award-detail">Outstanding performance · Toyota Material Handling</div>
+        <div class="award-year">Jul 2021</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-wrap-sm">
+    <!-- <div class="contact-canvas-card reveal"><canvas id="contact-canvas"></canvas></div> -->
+    <div class="contact-center reveal">
+      <div class="pill-label">💌 Get In Touch</div>
+      <h2 class="section-title">Let's Build Something Nice Together</h2>
+      <p class="contact-desc">Open to full-time roles, freelance projects, and collaborations. Drop a message — I'd love to hear from you! 🌸</p>
+      <div class="contact-cards">
+        <a href="mailto:ameyaade@gmail.com" class="contact-link">✉️ ameyaade@gmail.com</a>
+        <a href="https://www.linkedin.com/in/ameya-ade/" target="_blank" class="contact-link">💼 LinkedIn</a>
+        <a href="https://github.com/ameyaaade" target="_blank" class="contact-link">🐙 GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>Made with 💛 by Ameya Ade &nbsp;·&nbsp; Full-Stack Developer · Pune, India</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

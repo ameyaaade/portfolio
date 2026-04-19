@@ -1,0 +1,7 @@
+:root{
+  --cream:#fdf8f2; --warm:#f5efe6; --peach:#f9c9a8; --rose:#f4a7b9;
+  --mint:#a8d8c8; --sky:#b8d4f0; --lavender:#c9bef5; --sand:#e8d5b0;
+  --brown:#7a5c44; --text:#3d2e22; --muted:#9b8577; --white:#ffffff;
+  --card-bg:rgba(255,255,255,0.72); --shadow:0 8px 32px rgba(120,80,50,0.10);
+  --radius:20px;
+}
